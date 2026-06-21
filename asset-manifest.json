@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/Actividad-Pagina-Web-Usando-Material-UI/static/css/main.485d9bbd.css",
-    "main.js": "/Actividad-Pagina-Web-Usando-Material-UI/static/js/main.647bdfa9.js",
+    "main.js": "/Actividad-Pagina-Web-Usando-Material-UI/static/js/main.6f612959.js",
     "index.html": "/Actividad-Pagina-Web-Usando-Material-UI/index.html",
     "main.485d9bbd.css.map": "/Actividad-Pagina-Web-Usando-Material-UI/static/css/main.485d9bbd.css.map",
-    "main.647bdfa9.js.map": "/Actividad-Pagina-Web-Usando-Material-UI/static/js/main.647bdfa9.js.map"
+    "main.6f612959.js.map": "/Actividad-Pagina-Web-Usando-Material-UI/static/js/main.6f612959.js.map"
   },
   "entrypoints": [
     "static/css/main.485d9bbd.css",
-    "static/js/main.647bdfa9.js"
+    "static/js/main.6f612959.js"
   ]
 }
